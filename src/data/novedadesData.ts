@@ -1,4 +1,5 @@
 import { CAUTELAR_COLEGIO_ABOGADOS_VILLA_MARIA_SECTIONS } from "@/data/novedades/cautelar-colegio-abogados-villa-maria-ley-27802.sections";
+import { CEPIS_JUECES_EN_COMISION_SECTIONS } from "@/data/novedades/fallo-cepis-jueces-en-comision-decreto-137-2025.sections";
 
 export type NovedadKind = "news" | "document";
 
@@ -47,6 +48,29 @@ export type NovedadDocument = NovedadBase & {
 export type Novedad = NovedadNews | NovedadDocument;
 
 export const NOVEDADES: Novedad[] = [
+  {
+    kind: "document",
+    slug: "fallo-cepis-jueces-en-comision-decreto-137-2025",
+    title: "Jueces en comisión: la Cámara Federal de La Plata declaró abstracta la causa por el Decreto 137/2025 - \"Cepis y otros c/ Poder Ejecutivo Nacional s/ Nulidad de acto administrativo\"",
+    excerpt:
+      "La Sala II declaró abstracta la acción de nulidad e inconstitucionalidad contra el decreto que designó en comisión a dos jueces de la Corte Suprema, por el rechazo de los pliegos en el Senado, la renuncia de uno de los designados y el vencimiento del plazo del art. 99, inc. 19, de la Constitución Nacional. Confirmó que los actos jurisdiccionales y administrativos dictados con esa integración no quedan alcanzados, con fundamento en la seguridad jurídica.",
+    date: "2026-12-10",
+    metadata: {
+      jurisdiccion: "Nacional",
+      tipoNorma: "Fallo",
+      numeroNorma: "Cita IJ-VI-CDXV-654",
+      emisor: "Cámara Federal de Apelaciones de La Plata - Sala II",
+      fechaSancion: "10-12-2026",
+      publicacionBO: "No aplica",
+    },
+    sections: CEPIS_JUECES_EN_COMISION_SECTIONS,
+    related: [
+      {
+        title: "Área: Derecho Administrativo y Constitucional",
+        href: "/areas/Administrativo-Constitucional",
+      },
+    ],
+  },
   {
     kind: "document",
     slug: "cautelar-colegio-abogados-villa-maria-ley-27802",

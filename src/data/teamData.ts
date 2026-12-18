@@ -94,8 +94,8 @@ export const pasantes: TeamMember[] = [
 export const colaboradores: TeamMember[] = [
   {
     name: "Lucía Rey Leyes",
-    role: "Pasante (Convenio U.N.L.)",
-    role_en: "Intern (U.N.L. Agreement)",
+    role: "Abogada",
+    role_en: "Lawyer",
     bio: "",
     bio_en: "",
   },

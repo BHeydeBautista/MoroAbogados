@@ -83,9 +83,9 @@ export const abogados: TeamMember[] = [
 
 export const pasantes: TeamMember[] = [
   {
-    name: "Lucía Rey Leyes",
-    role: "Pasante (Convenio U.N.L.)",
-    role_en: "Intern (U.N.L. Agreement)",
+    name: "Tomás D. Ormache",
+    role: "Abogado",
+    role_en: "Lawyer",
     bio: "",
     bio_en: "",
   },
@@ -93,9 +93,9 @@ export const pasantes: TeamMember[] = [
 
 export const colaboradores: TeamMember[] = [
   {
-    name: "Tomás D. Ormache",
-    role: "Abogado",
-    role_en: "Lawyer",
+    name: "Lucía Rey Leyes",
+    role: "Pasante (Convenio U.N.L.)",
+    role_en: "Intern (U.N.L. Agreement)",
     bio: "",
     bio_en: "",
   },
